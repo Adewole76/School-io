@@ -110,7 +110,7 @@ const templateParams = {
     reset_code: resetCode, // maps to EmailJS template variable
     user_email:  userEmail,
     duration: '15 minutes',
-    headWording: 'Your Password Reset Code is'
+    headWording: `Go to this link ${window.location.origin}/pages/reset-password.html Your Password Reset Code is `
 
 };
 
