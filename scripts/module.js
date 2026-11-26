@@ -17,7 +17,7 @@ const templateParams = {
     reset_code: resetCode, // maps to EmailJS template variable
     user_email:  userEmail,
     duration: duration,
-    headWording: `Welcome to Greendale Portal! go to the reset page using the link and Use code use the code to set your password ${window.location.origin}/pages/admin-manage-students.html`
+    headWording: `Welcome to Greendale Portal! go to the reset page using the link and Use code use the code to set your password ${window.location.origin}/pages/reset-password.html`
 };
 
 //  Service ID and Template ID
